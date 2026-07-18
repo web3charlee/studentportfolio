@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Planner —  Ronke Christiana</title>
+  <meta name="description" content="Interactive academic task planner: add, complete, and delete tasks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Afolayan Ronke Christiana
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="tab-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">about</a>
+        <a href="projects.html">projects</a>
+        <a href="planner.html">planner</a>
+        <a href="contact.html">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container" style="border-top:none; padding-top:clamp(2rem,5vw,3.5rem);">
+      <div class="section-head">
+        <p class="eyebrow">// planner.html</p>
+        <h1>Academic planner</h1>
+        <p>Add coursework, mark it done, and clear it out. Everything here runs in the browser with plain JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="section container" style="border-top:none;">
+      <div class="planner-shell">
+        <form class="planner-toolbar" id="task-form">
+          <label for="task-input" class="visually-hidden" style="position:absolute; width:1px; height:1px; overflow:hidden;">Task description</label>
+          <input type="text" id="task-input" name="task" placeholder="Add a task — e.g. Finish COS 106 term project" required maxlength="120" />
+          <select id="task-priority" aria-label="Priority">
+            <option value="low">Low priority</option>
+            <option value="medium" selected>Medium priority</option>
+            <option value="high">High priority</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Add task</button>
+        </form>
+
+        <div class="planner-stats">
+          <span>Total: <strong id="stat-total">0</strong></span>
+          <span>Completed: <strong id="stat-done">0</strong></span>
+          <span>Remaining: <strong id="stat-remaining">0</strong></span>
+        </div>
+
+        <ul class="task-list" id="task-list" aria-live="polite">
+          <!-- Tasks are rendered here by js/planner.js -->
+        </ul>
+
+        <p class="empty-state" id="empty-state">No tasks yet — add your first one above.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Afolayan Ronke Christiana. Built for COS 106.</span>
+      <a href="mailto:a.ronke6650@miva.edu.ng">a.ronke6650@miva.edu.ng</a>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/planner.js"></script>
+</body>
+</html>

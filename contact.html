@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ronke Christiana</title>
+  <meta name="description" content="Get in touch with Charles Okafor via the contact form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Afolayan Ronke Christiana
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="tab-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">about</a>
+        <a href="projects.html">projects</a>
+        <a href="planner.html">planner<span class="dot-unsaved" aria-hidden="true">●</span></a>
+        <a href="contact.html">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container" style="border-top:none; padding-top:clamp(2rem,5vw,3.5rem);">
+      <div class="section-head">
+        <p class="eyebrow">// contact.html</p>
+        <h1>Get in touch</h1>
+        <p>Send a message below — every field is validated in the browser before it "submits".</p>
+      </div>
+    </section>
+
+    <section class="section container" style="border-top:none;">
+      <form class="form-grid" id="contact-form" novalidate>
+        <div class="field" id="field-name">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" />
+          <span class="field-error" id="error-name"></span>
+        </div>
+
+        <div class="field" id="field-email">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" />
+          <span class="field-error" id="error-email"></span>
+        </div>
+
+        <div class="field" id="field-phone">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Digits only" />
+          <span class="field-error" id="error-phone"></span>
+        </div>
+
+        <div class="field" id="field-message">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+          <span class="field-error" id="error-message"></span>
+        </div>
+
+        <div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </div>
+
+        <div class="form-status" id="form-status" role="status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Afolayan Ronke Christiana. Built for COS 106.</span>
+      <a href="mailto:a.ronke6650@miva.edu.ng">a.ronke6650@miva.edu.ng</a>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

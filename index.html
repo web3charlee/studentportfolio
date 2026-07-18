@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Afolayan  Christiana — Student Portfolio</title>
+  <meta name="description" content="Personal academic portfolio and planner for Charles Okafor, Computer Science student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Afolayan Ronke Christiana
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="tab-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">aboutl</a>
+        <a href="projects.html">projects</a>
+        <a href="planner.html">plannerl<span class="dot-unsaved" aria-hidden="true">●</span></a>
+        <a href="contact.html">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">// welcome</p>
+        <h1>Hi, I'm Ronke <br />I build things for the web.</h1>
+        <p class="lede">
+          First year Computer Science student, currently deep into HTML, CSS and
+          JavaScript. This site is both my portfolio and my academic control room:
+          projects, skills, and a live planner I actually use to track coursework.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">View projects</a>
+          <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="avatar-frame">
+          <img src="images/ronke.jpg.jpg" alt="Illustrated portrait placeholder for Charles Okafor" width="400" height="400" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="bio">
+      <div class="section-head">
+        <p class="eyebrow">// about-preview</p>
+        <h2>A quick introduction</h2>
+        <p>
+          I'm a Computer Science undergraduate with a focus on front-end
+          development and human-friendly interfaces. I like taking a messy
+          brief — like a term-project spec — and turning it into something
+          that's clean, fast, and works properly on a phone. Outside of
+          coursework, I'm usually reading about design systems, contributing
+          to small open-source repos, or restringing my keyboard switches.
+        </p>
+      </div>
+
+      <ul class="grid grid-3">
+        <li class="card">
+          <h3>🎓 Currently studying</h3>
+          <p>B.Sc. Computer Science, focused on web technologies and software fundamentals.</p>
+        </li>
+        <li class="card">
+          <h3>🛠️ Core stack</h3>
+          <p>HTML5, CSS3 (Flexbox &amp; Grid), and vanilla JavaScript — no frameworks, on purpose.</p>
+        </li>
+        <li class="card">
+          <h3>🎯 Right now</h3>
+          <p>Building this portfolio site as my COS 106 term project, end to end.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section container" id="highlight-video">
+      <div class="section-head">
+        <p class="eyebrow">// showreel</p>
+        <h2>60-second walkthrough</h2>
+        <p>A short screen recording walking through how the planner and project pages work.</p>
+      </div>
+      <div class="table-wrap" style="border:1px solid var(--border); border-radius:10px; overflow:hidden; aspect-ratio:16/9;">
+        <video controls preload="none" poster="images/project1.svg" style="width:100%; height:100%; display:block; background:#000;">
+          <source src="" type="video/mp4" />
+          Your browser does not support embedded video. This section demonstrates the
+          HTML <code>&lt;video&gt;</code> element required by the project brief — swap the
+          <code>src</code> attribute for a real recording before submission.
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Afolayan Ronke Christiana. Built for COS 106.</span>
+      <a href="mailto:a.ronke6650@miva.edu.ng">a.ronke6650@miva.edu.ng</a>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

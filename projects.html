@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects —  Ronke Christiana</title>
+  <meta name="description" content="Sample projects by  Ronke Christiana: a task planner, weather dashboard, and quiz app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Afolayan Ronke Christiana
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+      <nav class="tab-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">about</a>
+        <a href="projects.html">projectsl</a>
+        <a href="planner.html">planner<span class="dot-unsaved" aria-hidden="true">●</span></a>
+        <a href="contact.html">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container" style="border-top:none; padding-top:clamp(2rem,5vw,3.5rem);">
+      <div class="section-head">
+        <p class="eyebrow">// projects.html</p>
+        <h1>Selected projects</h1>
+        <p>Three builds from coursework and personal practice. Links are illustrative placeholders for this brief.</p>
+      </div>
+    </section>
+
+    <section class="section container" style="border-top:none;">
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="project-thumb">
+            <img src="images/project1.svg" alt="Screenshot mockup of the task planner interface with three checklist items" loading="lazy" />
+          </div>
+          <h3>Academic Task Planner</h3>
+          <p>An interactive to-do list for tracking assignments — add, complete, and delete tasks, built with vanilla JavaScript and the DOM API.</p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="planner.html">Open live demo →</a>
+        </article>
+
+        <article class="card">
+          <div class="project-thumb">
+            <img src="images/project2.svg" alt="Screenshot mockup of a weather dashboard showing temperature and a five day forecast" loading="lazy" />
+          </div>
+          <h3>Weather Dashboard</h3>
+          <p>A small dashboard concept that lays out current conditions and a short forecast using a CSS Grid layout.</p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">Fetch API</span>
+          </div>
+          <a href="https://github.com/example/weather-app" target="_blank" rel="noopener">View repository →</a>
+        </article>
+
+        <article class="card">
+          <div class="project-thumb">
+            <img src="images/project3.svg" alt="Screenshot mockup of a multiple choice quiz app showing a CSS question" loading="lazy" />
+          </div>
+          <h3>Front-End Quiz App</h3>
+          <p>A multiple-choice quiz on web fundamentals with a running score, progress bar, and instant feedback per answer.</p>
+          <div class="tag-row">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Arrays</span>
+            <span class="tag">Events</span>
+          </div>
+          <a href="https://github.com/example/quiz-app" target="_blank" rel="noopener">View repository →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Afolayan Ronke Christiana. Built for COS 106.</span>
+      <a href="mailto:a.ronke6650@miva.edu.ng">a.ronke6650@miva.edu.ng</a>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
